@@ -8,7 +8,7 @@ Two transform coders written in MATLAB, compared on three standard images at eve
 
 ## Results
 
-- **Haar leads on all three images**, by 6 to 14 dB SNR at a ratio of 2, and the curves draw together towards 50.
+- **Haar leads on all three images**, by 6 to 14 dB SNR at a ratio of 2, and the curves draw together toward 50.
 - **The two bases place their error differently.** Fourier spreads it across the image as ringing near edges, and
   Haar keeps it local in blocks.
 
